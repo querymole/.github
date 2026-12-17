@@ -1,0 +1,2 @@
+# .github
+QueryMole Database Client
